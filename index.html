@@ -2,6 +2,8 @@
 <html>
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -9,19 +11,19 @@
 </head>
 
 <body class="bg-gray-50 font-sans h-[2000px]">
+    <header>
 
-    <div
-        class=" h-[70px] w-full  bg-white flex justify-center shadow-lg items-center gap-40 capitalize fixed z-50 top-0">
-        <div class="flex justify-center items-center gap-3">
-            <div class="text-blue-600 text-3xl font-bold">DigitalPro </div>
-            <div class="">
-                <span class="bg-blue-100 px-2 py-1 rounded-xl text-sm font-normal text-blue-600">Marketing Agency</span>
-
+    <div class=" h-[70px] w-full  bg-white flex justify-between md:justify-center shadow-lg items-center px-4 md:gap-40 capitalize fixed z-50 top-0">
+       
+      <div class="flex justify-center items-center gap-2 md:gap-3">
+            <div class="text-blue-600 text-2xl md:text-3xl font-bold">DigitalPro </div>
+            <div class="hidden md:block">
+                <span class="bg-blue-100 px-2 py-1 rounded-xl text-xs md:text-sm font-normal text-blue-600">Marketing Agency</span>
             </div>
         </div>
 
 
-        <div>
+        <div class="hidden md:block">
             <ul class="">
                 <li class="inline-block m-4 text-gray-600  hover:text-blue-600 ">Home</li>
                 <li class="inline-block m-4 text-gray-600 hover:text-blue-600 ">Services</li>
@@ -30,52 +32,92 @@
                 <li class="inline-block m-4 text-gray-600 hover:text-blue-600 ">contact us</li>
             </ul>
         </div>
-        <div>
+        <div class="hidden md:block">
             <button
                 class="w-[200px] h-[40px] bg-blue-600 text-white rounded-lg capitalize hover:shadow-xl shadow-black-100">get
                 a consultation</button>
         </div>
 
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobileMenuBtn" class="md:hidden text-2xl text-gray-600 hover:text-blue-600">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </div>
+    
+
+    <!-- Mobile Navigation Menu -->
+    <div id="mobileMenu" class="fixed top-[70px] left-0 right-0 bg-white shadow-lg md:hidden hidden z-40">
+        <nav>
+            <ul class="flex flex-col space-y-0">
+            <li class="py-4 px-4 text-gray-600 hover:text-blue-600 hover:bg-blue-50 border-b mobile-link">
+                <i class="fas fa-home mr-3"></i>Home
+            </li>
+            <li class="py-4 px-4 text-gray-600 hover:text-blue-600 hover:bg-blue-50 border-b mobile-link">
+                <i class="fas fa-cogs mr-3"></i>Services
+            </li>
+            <li class="py-4 px-4 text-gray-600 hover:text-blue-600 hover:bg-blue-50 border-b mobile-link">
+                <i class="fas fa-briefcase mr-3"></i>Our Work
+            </li>
+            <li class="py-4 px-4 text-gray-600 hover:text-blue-600 hover:bg-blue-50 border-b mobile-link">
+                <i class="fas fa-users mr-3"></i>Our Team
+            </li>
+            <li class="py-4 px-4 text-gray-600 hover:text-blue-600 hover:bg-blue-50 border-b mobile-link">
+                <i class="fas fa-envelope mr-3"></i>Contact Us
+            </li>
+            <li class="py-4 px-4">
+                <button class="w-full h-[40px] bg-blue-600 text-white rounded-lg capitalize hover:shadow-xl shadow-black-100 text-sm">
+                    Get Consultation
+                </button>
+            </li>
+        </ul>
+        </nav>
+      
     </div>
 
     <div class="pt-20"></div>
+    </header>
     <!-- the second section-->
+     <main>
     <div
-        class="min-h-screen  flex justify-center items-center gap-40 relative  bg-gradient-to-br from-blue-50 via-white to-purple-50 ">
-        <div class=" w-[550px] h-auto flex flex-col space-y-7 p-1">
-            <h1 class="text-6xl font-bold ">We Create <span class="text-blue-600">Digital Success</span> for Your Brand
+        class="min-h-screen  flex flex-col md:flex-row justify-center items-center gap-10 md:gap-40 relative px-4 md:px-0 bg-gradient-to-br from-blue-50 via-white to-purple-50 ">
+        <div class=" w-full md:w-[550px] h-auto flex flex-col space-y-7 p-1">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold ">We Create <span class="text-blue-600">Digital Success</span> for Your Brand
             </h1>
-            <p class="text-gray-600 leading-[25px]">We provide integrated marketing solutions that help your company
+            <p class="text-gray-600 leading-[25px] text-sm md:text-base">We provide integrated marketing solutions that help your company
                 grow and increase sales through innovative strategies.</p>
-            <ul>
-                <li class="inline-block ml-3">
+                <nav>
+    <ul class="flex flex-col sm:flex-row sm:flex-wrap gap-2 sm:gap-3">
+                <li class="inline-block ml-0 sm:ml-3">
                     <i
                         class="fas fa-check text-white text-xs bg-green-500 w-[25px] h-[25px] text-center rounded-full pt-1 "></i>
-                    <a href="#">10+ Years Experience</a>
+                    <a href="#" class="text-sm sm:text-base">10+ Years Experience</a>
                 </li>
 
-                <li class="inline-block ml-3">
+                <li class="inline-block ml-0 sm:ml-3">
                     <i
                         class="fas fa-check text-white text-xs bg-green-500 w-[25px] h-[25px] text-center rounded-full pt-1 "></i>
 
-                    <a href="#">+500 Clients</a>
+                    <a href="#" class="text-sm sm:text-base">+500 Clients</a>
 
                 </li>
 
-                <li class="inline-block ml-3">
+                <li class="inline-block ml-0 sm:ml-3">
                     <i
                         class="fas fa-check text-white text-xs bg-green-500 w-[25px] h-[25px] text-center rounded-full pt-1 "></i>
 
-                    <a href="#">Professional Team</a>
+                    <a href="#" class="text-sm sm:text-base">Professional Team</a>
                 </li>
             </ul>
+                </nav>
+        
 
-            <div class="flex justify-start items-center gap-5">
+            <div class="flex flex-col sm:flex-row justify-start items-center gap-3 sm:gap-5">
                 <button
-                    class="w-[250px] h-[60px] bg-blue-600 text-white rounded-lg text-lg font-semibold hover:shadow-xl shadow-black-100 capitalize focus:ring-4 focus:ring-blue-300 ">Start
+                    class="w-full sm:w-[250px] h-[50px] sm:h-[60px] bg-blue-600 text-white rounded-lg text-sm sm:text-lg font-semibold hover:shadow-xl shadow-black-100 capitalize focus:ring-4 focus:ring-blue-300 ">Start
                     your journery now</button>
                 <button
-                    class="w-[200px] h-[60px] border-2 border-gray-300 rounded-lg font-normal text-xl hover:border-blue-600">
+                    class="w-full sm:w-[200px] h-[50px] sm:h-[60px] border-2 border-gray-300 rounded-lg font-normal text-sm sm:text-xl hover:border-blue-600">
                     <i class="fas fa-play"></i>
                     wtach the video</button>
             </div>
@@ -85,7 +127,7 @@
 
 
 
-        <div class="w-[600px] h-[350px] bg-gradient-to-br from-blue-400 to-purple-400 rounded-3xl relative">
+        <div class="w-full md:w-[600px] h-[300px] md:h-[350px] bg-gradient-to-br from-blue-400 to-purple-400 rounded-3xl relative">
 
             <div class=" size-[60px] absolute top-10 right-10 bg-white/20  rounded-full"></div>
             <i
@@ -112,11 +154,14 @@
 
 
     </div>
+    </main>
 
 
     <!-- The Third Secction -->
+<section>
 
-    <div class="container min-h-screen space-y-[80px]  m-auto p-4  ">
+
+    <div class="container min-h-screen space-y-[50px]  m-auto p-4  ">
 
         <div class="space-y-4">
             <h2 class="text-4xl pt-10 font-bold capitalize text-center">Our Integrated Services</h2>
@@ -126,10 +171,10 @@
         </div>
 
 
-        <div class="cards flex justify-center items-center gap-10  mt-4">
+        <div class="cards grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10  mt-4">
 
             <div
-                class=" group w-[32%] h-[380px] border rounded-xl border-gray-300 p-7 hover:border-blue-600 hover:shadow-xl shadow-black-100  ">
+                class=" group w-full h-[380px] border rounded-xl border-gray-300 p-7 hover:border-blue-600 hover:shadow-xl shadow-black-100  ">
                 <div class="  size-[60px] bg-blue-100 rounded-xl text-center group-hover:bg-blue-500">
                     <i
                         class="fas fa-chart-line text-3xl text-blue-600 group-hover:text-white transition leading-[60px]"></i>
@@ -161,7 +206,7 @@
             </div>
 
             <div
-                class=" group w-[32%] h-[380px] border rounded-xl border-gray-300 p-7 hover:border-purple-600  hover:shadow-xl shadow-black-100  ">
+                class=" group w-full h-[380px] border rounded-xl border-gray-300 p-7 hover:border-purple-600  hover:shadow-xl shadow-black-100  ">
                 <div class="  size-[60px] bg-purple-100  rounded-xl text-center  group-hover:bg-purple-600">
                     <i
                         class="fab fa-facebook text-3xl text-purple-600 group-hover:text-white transition leading-[60px]"></i>
@@ -194,7 +239,7 @@
 
             </div>
             <div
-                class=" group w-[32%] h-[380px] border rounded-xl border-gray-300 p-7 hover:border-green-600  hover:shadow-xl shadow-black-100  ">
+                class=" group w-full h-[380px] border rounded-xl border-gray-300 p-7 hover:border-green-600  hover:shadow-xl shadow-black-100  ">
                 <div class="  size-[60px] bg-green-100 rounded-xl text-center group-hover:bg-green-600">
                     <i class="fas fa-code text-3xl text-green-600 group-hover:text-white transition leading-[60px]"></i>
                 </div>
@@ -227,48 +272,48 @@
         </div>
 
     </div>
-
+</section>
 
     <!-- The fourth section -->
-    <div
-        class="w-full h-[270px] bg-gradient-to-r from-blue-600 to-purple-600 relative overflow-hidden flex justify-center items-center gap-40">
+     <section>
+    <div class="w-full h-[500px] md:h-[270px] bg-gradient-to-r from-blue-600 to-purple-600 relative overflow-hidden flex flex-col md:flex-row justify-center items-center gap-8 md:gap-40 py-10 md:py-0 px-4 md:px-0">
 
         <div class="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
         <div class="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full translate-x-1/2 translate-y-1/2"></div>
         <div class="text-center">
-            <h2 class="text-6xl text-white font-bold leading-[80px]">+500</h2>
-            <p class="capitalize text-blue-100 text-xl">Clients Worldwide</p>
+            <h2 class="text-4xl md:text-6xl text-white font-bold leading-[50px] md:leading-[80px]">+500</h2>
+            <p class="capitalize text-blue-100 text-lg md:text-xl">Clients Worldwide</p>
         </div>
         <div class="text-center">
-            <h2 class="text-6xl text-white font-bold leading-[80px]">+1000</h2>
-            <p class="capitalize text-blue-100 text-xl">Projects Completed</p>
+            <h2 class="text-4xl md:text-6xl text-white font-bold leading-[50px] md:leading-[80px]">+1000</h2>
+            <p class="capitalize text-blue-100 text-lg md:text-xl">Projects Completed</p>
         </div>
         <div class="text-center">
-            <h2 class="text-6xl text-white font-bold leading-[80px]">+50</h2>
-            <p class="capitalize text-blue-100 text-xl">Marketing Experts</p>
+            <h2 class="text-4xl md:text-6xl text-white font-bold leading-[50px] md:leading-[80px]">+50</h2>
+            <p class="capitalize text-blue-100 text-lg md:text-xl">Marketing Experts</p>
         </div>
         <div class="text-center">
-            <h2 class="text-6xl text-white font-bold leading-[80px]">+10</h2>
-            <p class="capitalize text-blue-100 text-xl">Years of Experience</p>
+            <h2 class="text-4xl md:text-6xl text-white font-bold leading-[50px] md:leading-[80px]">+10</h2>
+            <p class="capitalize text-blue-100 text-lg md:text-xl">Years of Experience</p>
         </div>
 
 
 
     </div>
 
-
+     </section>
     <!-- fifth section -->
-
-    <div class="container min-h-screen space-y-4 m-auto mt-7 ">
+<section>
+    <div class="container min-h-screen space-y-[50px] m-auto mt-7 px-4 md:px-0">
         <div class="text-center p-7 space-y-4">
-            <h2 class="text-4xl pt-10 font-bold capitalize text-center">Our Creative Team</h2>
-            <p class="text-xl text-gray-600 max-w-2xl mx-auto">An elite group of the best digital marketing experts.</p>
+            <h2 class="text-3xl md:text-4xl pt-10 font-bold capitalize text-center">Our Creative Team</h2>
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">An elite group of the best digital marketing experts.</p>
         </div>
-        <div class="w-full h-auto flex justify-center items-center gap-10">
-            <div class="cards px-2 ">
+        <div class="w-full h-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-10">
+            <div class="cards px-0 md:px-2 ">
 
                 <div
-                    class="card_1 w-[290px] h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
+                    class="card_1 w-full h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
 
                     <div
                         class="w-full h-[60%] bg-gradient-to-br from-blue-400 to-purple-400 rounded-t-xl flex justify-center items-center relative ">
@@ -305,10 +350,10 @@
 
             <!-- Card_2 -->
 
-            <div class="cards px-2 ">
+            <div class="cards px-0 md:px-2 ">
 
                 <div
-                    class="card_1 w-[290px] h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
+                    class="card_1 w-full h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
 
                     <div
                         class="w-full h-[60%] bg-gradient-to-br from-purple-400 to-pink-400 rounded-t-xl flex justify-center items-center relative ">
@@ -343,10 +388,10 @@
 
             <!-- Card_3 -->
 
-            <div class="cards px-2 ">
+            <div class="cards px-0 md:px-2 ">
 
                 <div
-                    class="card_1 w-[290px] h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
+                    class="card_1 w-full h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
 
                     <div
                         class="w-full h-[60%] bg-gradient-to-br from-green-400 to-blue-400  rounded-t-xl flex justify-center items-center relative ">
@@ -381,10 +426,10 @@
 
             <!-- Card_4 -->
 
-            <div class="cards px-2 ">
+            <div class="cards px-0 md:px-2 ">
 
                 <div
-                    class="card_1 w-[290px] h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
+                    class="card_1 w-full h-[390px] bg-white rounded-xl overflow-hidden shadow-xl group hover:shadow-2xl transition  ">
 
                     <div
                         class="w-full h-[60%] bg-gradient-to-br from-yellow-400 to-orange-400  rounded-t-xl flex justify-center items-center relative ">
@@ -418,28 +463,29 @@
             </div>
         </div>
     </div>
+</section>
 
     <!-- Footer Section -->
+<footer>
+    <div class=" w-full min-h-screen bg-gray-900 m-auto flex flex-col lg:flex-row justify-center items-center gap-10 md:gap-20 p-4 md:p-7 py-10 md:py-0">
 
-    <div class=" w-full min-h-screen bg-gray-900 m-auto flex justify-center items-center gap-20 p-7">
-
-        <div class="w-[600px] h-[550px] bg-gray-800 rounded-3xl p-6 flex flex-col justify-center items-center ">
+        <div class="w-full lg:w-[600px] h-auto bg-gray-800 rounded-3xl p-6 flex flex-col justify-center items-center ">
             <form class="w-full h-auto space-y-7 flex flex-col justify-center items-start  ">
                 <label class="text-white  text-2xl font-bold">Contact Us</label>
-                <input type="text" class="w-full h-[60px] bg-gray-700 border border-gray-600  rounded-lg placeholder:px-4 text-white focus:ring-4 ring-blue-300 focus:outline-0" placeholder="Full Name">
-                <input type="Email Adress " class="w-full h-[60px] bg-gray-700 border border-gray-600  rounded-lg placeholder:px-4 text-white focus:ring-4 ring-blue-300 focus:outline-0 " placeholder="Email Address">
-                <textarea  class="w-full h-[150px] bg-gray-700 border border-gray-600  rounded-lg placeholder: p-4 text-white focus:ring-4 ring-blue-300 focus:outline-0    " placeholder="Your message..."></textarea>
-                <button class="w-full h-[60px] bg-blue-700 text-xl text-white font-sans rounded-lg hover:opacity-80 focus:ring-4 ring-blue-300 focus:outline-0  ">Send Message</button>
+                <input type="text" class="w-full h-[50px] md:h-[60px] bg-gray-700 border border-gray-600  rounded-lg placeholder:px-4 text-white focus:ring-4 ring-blue-300 focus:outline-0 text-sm md:text-base" placeholder="Full Name">
+                <input type="Email Adress " class="w-full h-[50px] md:h-[60px] bg-gray-700 border border-gray-600  rounded-lg placeholder:px-4 text-white focus:ring-4 ring-blue-300 focus:outline-0 text-sm md:text-base " placeholder="Email Address">
+                <textarea  class="w-full h-[120px] md:h-[150px] bg-gray-700 border border-gray-600  rounded-lg placeholder: p-4 text-white focus:ring-4 ring-blue-300 focus:outline-0 text-sm md:text-base    " placeholder="Your message..."></textarea>
+                <button class="w-full h-[50px] md:h-[60px] bg-blue-700 text-lg md:text-xl text-white font-sans rounded-lg hover:opacity-80 focus:ring-4 ring-blue-300 focus:outline-0  ">Send Message</button>
 
 
 
             </form>
         </div>
 
-        <div class="links w-[600px] h-[550px]  p-7 space-y-4">
+        <div class="links w-full lg:w-[600px] h-auto p-7 space-y-4">
             <h2 class="text-white  text-2xl font-bold">Contact Information</h2>
-            <div class="card-parent w-full h-auto ">
-                <div class="card_1 w-auto h-[70px] flex justify-start items-center gap-4 ">
+            <div class="card-parent w-full h-auto space-y-4">
+                <div class="card_1 w-full flex justify-start items-center gap-4 ">
                     <div class="icon w-[45px] h-[45px] bg-blue-600/20  text-center rounded-lg ">
                      <i class="fas fa-map-marker-alt text-blue-500 text-xl leading-[45px]"></i>
                     </div>
@@ -452,7 +498,7 @@
                     </div>
 
                 </div>
-                      <div class=" w-auto h-[70px] flex justify-start items-center gap-4 ">
+                      <div class="w-full flex justify-start items-center gap-4 ">
                     <div class="icon w-[45px] h-[45px] bg-blue-600/20  text-center rounded-lg ">
                      <i class="fas fa-phone  text-blue-500 text-xl leading-[45px]"></i>
                     </div>
@@ -466,7 +512,7 @@
 
                 </div>
 
-                      <div class=" w-auto h-[70px] flex justify-start items-center gap-4 ">
+                      <div class="w-full flex justify-start items-center gap-4 ">
                     <div class="icon w-[45px] h-[45px] bg-blue-600/20  text-center rounded-lg ">
                      <i class="fas fa-envelope text-blue-500 text-xl leading-[45px]"></i>
                     </div>
@@ -503,7 +549,7 @@
 
 
 
-
+</footer>
 
 </body>
 
